@@ -35,3 +35,5 @@ __pycache__/
 
 # soroban-sdk test debug snapshots (contracts/)
 test_snapshots/
+
+.claude/worktrees/
